@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# MARBERTv2 weights (650 MB) live on the Hugging Face Hub, not in git
+models/marbert/
+
+# Secrets
+.streamlit/secrets.toml
+.env
+
+# Claude Code local files
+.claude/

@@ -1,0 +1,10 @@
+# Packages for the Streamlit app (Streamlit Cloud installs this file).
+# For the notebooks, use requirements-notebooks.txt.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+transformers==5.27.1
+streamlit==1.68.0
+pandas==3.0.3
+numpy==1.26.4
+scikit-learn==1.9.0
+joblib==1.5.3

@@ -1,0 +1,2 @@
+model,F1_sarcastic,precision_sarcastic,recall_sarcastic,macro_F1,accuracy
+MARBERTv2,0.6301824212271974,0.5769230769230769,0.6942752740560292,0.7352773237130976,0.777

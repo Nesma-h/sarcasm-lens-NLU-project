@@ -1,0 +1,3 @@
+model,F1_sarcastic,precision_sarcastic,recall_sarcastic,macro_F1,accuracy
+Dummy (always non-sarcastic),0.0,0.0,0.0,0.42073759413014095,0.7263333333333334
+BiLSTM + TF-IDF,0.5219465648854962,0.42901960784313725,0.6662606577344702,0.6326433644099612,0.666

@@ -1,0 +1,2 @@
+model,F1_sarcastic,precision_sarcastic,recall_sarcastic,macro_F1,accuracy
+BiLSTM + TF-IDF,0.5186567164179104,0.434375,0.6435185185185185,0.693512031678343,0.7932692307692307
