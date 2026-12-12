@@ -1,5 +1,11 @@
 # NLU_PR: Arabic Sarcasm Detection (ArSarcasm-v2)
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://nesma-h-sarcasm-lens-nlu-project-app-oqrwsa.streamlit.app/)
+
+**Live demo:** https://nesma-h-sarcasm-lens-nlu-project-app-oqrwsa.streamlit.app/
+
+**MARBERTv2 model:** https://huggingface.co/nes-ma/sarcasm-marbertv2
+
 Dataset: ArSarcasm-v2 (github.com/iabufarha/ArSarcasm-v2, HF: arbml/ArSarcasm_v2).
 Citation: copy the official BibTeX from the dataset GitHub repo (WANLP 2021 shared task overview).
 
